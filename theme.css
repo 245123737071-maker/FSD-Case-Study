@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    padding: 40px;
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    /* Same theme as your right + left + top frames */
+    background: linear-gradient(135deg, #003C46, #006C73, #1CC5B7);
+    color: #E8FFFB;
+}
+
+h3 {
+    text-align: center;
+    font-size: 34px;
+    background: linear-gradient(90deg, #E8FFFB, #A9FFF4);
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-bottom: 30px;
+}
+
+/* Style your existing table */
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 18px;
+    font-size: 18px;
+}
+
+th {
+    background: rgba(0, 0, 0, 0.25);
+    color: #A9FFF4;
+}
+
+td {
+    color: #E8FFFB;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Hover effect */
+tr:hover {
+    background: rgba(255, 255, 255, 0.12);
+    transition: 0.3s;
+}
+
+/* Book images */
+img {
+    width: 120px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+}
+
+/* Add to cart button */
+button {
+    padding: 12px 20px;
+    background: #0BD7A4;
+    color: #003C46;
+    border: none;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #A9FFF4;
+    transform: scale(1.08);
+}
